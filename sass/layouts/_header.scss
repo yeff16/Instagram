@@ -1,0 +1,25 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: #000;
+  border-bottom: 1px solid #262626;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  z-index: 1000;
+}
+
+.header .title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.header .messages-btn img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+}

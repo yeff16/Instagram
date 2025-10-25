@@ -1,0 +1,37 @@
+.aside {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .aside {
+    display: block;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 245px;
+    height: 100vh;
+    background: #000;
+    border-right: 1px solid #262626;
+    padding: 24px 12px;
+    z-index: 1000;
+  }
+
+  .aside .nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .aside .nav-btn img {
+    width: 24px;
+    height: 24px;
+    filter: brightness(0) invert(1);
+  }
+
+  .aside .instagram-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    color: #fff;
+  }
+}

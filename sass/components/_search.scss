@@ -1,0 +1,14 @@
+.search-input {
+  width: 215px;
+  height: 36px;
+  background: #262626;
+  border-radius: 8px;
+  padding: 0 16px;
+  font-size: 14px;
+  text-align: center;
+  color: #fff;
+}
+
+.search-input::placeholder {
+  color: #a8a8a8;
+}
